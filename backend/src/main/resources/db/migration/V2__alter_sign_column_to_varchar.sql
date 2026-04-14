@@ -1,0 +1,1 @@
+ALTER TABLE transactions ALTER COLUMN sign TYPE VARCHAR(1);
